@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello! 👋 I'm Andrés
 
-<!--
-**andresygerlin-wq/andresygerlin-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I'm passionate about technology and currently python programming.
 
-Here are some ideas to get you started:
+## 📚 What I'm Learning
+- Python fundamentals 🐍
+- Functions and programming logic
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🎯 My Goal
+Become a Python developer and create amazing projects.
+
+## 📫 How to Reach Me
+I'm always open to learning and collaborating!
+
 -->
