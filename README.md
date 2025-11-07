@@ -1,12 +1,15 @@
 # Hello! 👋 I'm Andrés
 
-## 🚀 About Me
-I'm passionate about technology and currently python programming.
+## 💻 About Me
+I'm passionate about technology and currently focus on Python programming and software development.
 
-## 📚 What I'm Learning
-- Python fundamentals 🐍
-- Functions and programming logic
-- Git and GitHub
+## 🎓 Academic Background
+**Computer Engineering** - UNED (University)
+
+## 📚 Technical Certifications & Studies
+- **Cybersecurity** - Ulatina University
+- **Networks** - TEC (Instituto Tecnológico de Costa Rica)
+- **Python for Data Science, AI & Development** - IBM (Coursera) 🐍
 
 ## 🎯 My Goal
 Become a Python developer and create amazing projects.
